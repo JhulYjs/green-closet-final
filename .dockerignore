@@ -1,0 +1,10 @@
+.git
+.env
+node_modules
+vendor
+storage/*.key
+docker-compose.yml
+phpunit.xml
+tests
+README.md
+bootstrap/cache/*.php
